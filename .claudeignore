@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Git internals
+.git/
+
+# Binary slide/presentation files
+Slides/
+*.pptx
+
+# Large binary assets in dist (if dist ignore is ever removed)
+*.png
+*.jpg
+*.ttf
+*.woff
+*.woff2
+
+# Lock file (large, not useful for Claude)
+package-lock.json
+
+# OS files
+.DS_Store
+
+# Old/archived instructions
+Old_instructions/

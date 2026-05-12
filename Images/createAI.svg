@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 13 13" fill="none">
+  <style>
+    .star-big { animation: float-up 2s ease-in-out -0.15s infinite; }
+    .star-small { animation: float-up 2s ease-in-out infinite; }
+
+    @keyframes float-up {
+      0% { opacity: 1; transform: translateY(0); }
+      50% { opacity: 1; transform: translateY(-2px); }
+      70% { opacity: 0; transform: translateY(-6px); }
+      71% { opacity: 0; transform: translateY(4px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+
+  <!-- Big star (top right) -->
+  <path class="star-big" d="M9.28711 6.19897L9.18601 5.92557C8.80519 4.89487 7.99367 4.08207 6.96434 3.70067L6.69141 3.59947L6.96434 3.49837C7.99367 3.11697 8.80519 2.3042 9.18601 1.27341L9.28711 1L9.38811 1.27341C9.76891 2.3042 10.5805 3.11697 11.6098 3.49837L11.8828 3.59947L11.6098 3.70067C10.5805 4.08207 9.76891 4.89487 9.38811 5.92557L9.28711 6.19897Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Small star (bottom left) -->
+  <path class="star-small" d="M3 11.7781L2.9221 11.5677C2.62868 10.7747 2.0034 10.1494 1.21029 9.85593L1 9.77806L1.21029 9.70028C2.0034 9.40684 2.62868 8.78151 2.9221 7.98843L3 7.77808L3.07782 7.98843C3.37123 8.78151 3.99657 9.40684 4.78965 9.70028L5 9.77806L4.78965 9.85593C3.99657 10.1494 3.37123 10.7747 3.07782 11.5677L3 11.7781Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+</svg>
