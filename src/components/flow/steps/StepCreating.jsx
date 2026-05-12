@@ -67,7 +67,7 @@ function SlideRow({ slide, totalSlides, done, themeFolder }) {
     }}>
       <SlideThumbnail slideIndex={slide.slideIndex} themeFolder={themeFolder} done={done} />
       <div style={{ flex: 1, minWidth: 0 }}>
-        <div style={{ display: 'flex', alignItems: 'center', gap: 6, fontSize: 12, color: '#999', marginBottom: 4 }}>
+        <div style={{ display: 'flex', alignItems: 'center', gap: 6, fontSize: 12, color: '#737373', marginBottom: 4 }}>
           <span>Slide {slide.slideIndex} out of {totalSlides}</span>
           {!done && (
             <svg stroke="hsl(228, 97%, 42%)" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" style={{ width: 13, height: 13, flexShrink: 0 }}>
@@ -538,6 +538,7 @@ export function StepCreating() {
 
         {/* Main content */}
         <motion.div
+          initial={false}
           animate={{ backgroundColor: presentationReady ? '#FDFDFD' : '#f9fafb' }}
           transition={{ duration: 0.5 }}
           style={{

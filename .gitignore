@@ -6,3 +6,4 @@ dist
 exports/
 .claude/
 memory/
+.vercel
